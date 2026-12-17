@@ -1,3 +1,7 @@
 [submodule "themes/academic"]
 	path = themes/academic
+<<<<<<< HEAD
 	url = https://github.com/HugoBlox/kit
+=======
+	url = https://github.com/gcushen/hugo-academic.git
+>>>>>>> parent of 8245a81 (Update .gitmodules)
